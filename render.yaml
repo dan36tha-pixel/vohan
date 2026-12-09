@@ -3,6 +3,10 @@ services:
     name: vohan
     runtime: docker
     plan: free
+    region: singapore
     dockerfilePath: ./Dockerfile
     healthCheckPath: /
     autoDeploy: true
+    envVars:
+      - key: PORT
+        value: 10000

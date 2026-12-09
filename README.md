@@ -25,10 +25,12 @@ Mở http://localhost:8080
 
 ## Deploy lên Render (miễn phí, tự build từ repo này)
 
-1. Vào https://render.com → **New** → **Web Service**
-2. Chọn **Public Git repository** → dán `https://github.com/dan36tha-pixel/vohan`
-3. Render tự đọc `render.yaml` / `Dockerfile`, bấm **Deploy**
-4. Sau ~2 phút có link dạng `https://vohan-xxxx.onrender.com`
+1. Vào https://render.com → **New +** → **Blueprint**
+2. Chọn repo `dan36tha-pixel/vohan` (cấp quyền GitHub nếu cần)
+3. Render đọc `render.yaml` → chọn region **Singapore**, instance **Free** → **Apply**
+4. Chờ 2–5 phút, link dạng `https://vohan.onrender.com`
+
+Hướng dẫn đầy đủ (từng màn hình, xử lý lỗi, giới hạn free): xem [DEPLOY-RENDER.md](DEPLOY-RENDER.md).
 
 ## Lưu ý
 
