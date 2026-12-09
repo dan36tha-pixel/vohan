@@ -23,3 +23,8 @@
 /app/Config/core.php
 /app/Config/database.php
 /vendors/*
+
+# Windows runner riêng c?a máy (du?ng d?n tuy?t d?i, không dùng cho server)
+php.ini
+cacert.pem
+

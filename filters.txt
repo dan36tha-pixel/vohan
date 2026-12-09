@@ -1,0 +1,5 @@
+# Thêm domain cần chặn vào đây, mỗi dòng 1 domain.
+# Dòng bắt đầu bằng # là ghi chú và sẽ bị bỏ qua.
+# Ví dụ:
+# ad.example.com
+# tracker.example.net
