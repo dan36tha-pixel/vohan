@@ -1,0 +1,14 @@
+{
+  "name": "vohan - PHP AdBlock Browser",
+  "image": "mcr.microsoft.com/devcontainers/php:1-8.2-bookworm",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": {
+      "label": "Web (PHP built-in server)",
+      "onAutoForward": "openBrowser",
+      "visibility": "public"
+    }
+  },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y --no-install-recommends libcurl4-openssl-dev libonig-dev && sudo docker-php-ext-install curl mbstring",
+  "postAttachCommand": "php -S 0.0.0.0:8000 -t ."
+}
