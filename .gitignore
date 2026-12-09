@@ -28,3 +28,7 @@
 php.ini
 cacert.pem
 
+
+# cloudflared binary (tai tu dong bang start-public.bat)
+bin/
+

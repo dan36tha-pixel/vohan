@@ -36,6 +36,12 @@ GitHub Pages **không chạy được PHP** (chỉ phục vụ file tĩnh) nên 
 `github.com/dan36tha-pixel/vohan`. Repo này chỉ chứa mã nguồn; muốn có web chạy thật thì dùng
 Render, Railway, Fly.io, VPS hoặc hosting PHP bất kỳ (chỉ cần copy `index.php` vào thư mục web).
 
+## Link công khai tạm thời (không cần tài khoản)
+
+Chạy `start-web.bat` trước, rồi chạy `start-public.bat` — script tự tải `cloudflared`
+và in ra link `https://<tên-ngẫu-nhiên>.trycloudflare.com`. Link sống chừng nào máy + 2 cửa sổ
+lệnh còn mở; tắt là mất.
+
 Các nền tảng khác:
 - Railway / Fly.io: chọn deploy from repo, có sẵn `Dockerfile`
 - Shared hosting / cPanel: upload `index.php` vào `public_html`
